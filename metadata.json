@@ -1,0 +1,7 @@
+{
+  "name": "PH-ESL Payroll Pro",
+  "description": "A comprehensive, flexible payroll system tailored for Philippine-based ESL companies. Features include DTR CSV processing, booking sync simulations, and automated PH statutory deduction calculations (SSS, PhilHealth, Pag-IBIG) under the TRAIN Law.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
